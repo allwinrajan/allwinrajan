@@ -1,232 +1,253 @@
-<div align="center" style="margin: 0; padding: 0;">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There;+I'm+Alvin+Irudaya+Rajan!;+Devops+Enginner;+Cloud+Engineer;+Solution+Architect;+vulnerability+Researcher!;+Cybersecurity+Analyst!;+Cybersecurity+Researcher!;+Ethical+Hacker!" />
+<!-- ===================== HEADER ===================== -->
+<div align="center">
+
+<img width="100%" src="banner.svg" alt="Alvin Irudaya Rajan S, DevOps and Cloud Engineer" />
+
+<a href="https://alvinrajan.vercel.app">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=I+build+platforms+that+keep+production+quiet.;AWS+%C2%B7+Kubernetes+%C2%B7+GitOps+%C2%B7+Terraform;Secure.+Automated.+Observable.;1.5%2B+yrs+%C2%B7+65%25+cloud+cost+reduction+%C2%B7+zero-downtime+releases" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://alvinrajan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-alvinrajan.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/alvinirudayarajan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:alvin.devopsengineer@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.youtube.com/@techwith_alvin"><img src="https://img.shields.io/badge/YouTube-techwith__alvin-ff0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+
 </div>
 
-<h3 align="center" style="margin-top: 5px;">Cloud & DevOps Engineer | Security Architect | Infrastructure Specialist</h3>
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=flat&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-DevOps-blue?style=flat&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/On--Prem%20Infra-Expert-critical?style=flat&logo=server&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CyberSecurity-Defense-black?style=flat&logo=protonvpn&logoColor=white"/>
-</p>
+<!-- ===================== ABOUT ===================== -->
+## 👋 About
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+I'm a **DevOps & Cloud Engineer** who designs, automates and runs secure, scalable infrastructure on **AWS and Kubernetes**, from a greenfield account to an on-call-ready platform. I own the whole path: architecture, networking, CI/CD, observability and production reliability.
 
-### About Me
+```yaml
+engineer:
+  name: Alvin Irudaya Rajan S
+  role: DevOps & Cloud Engineer
+  company: AgnoShin Technologies
+  location: Tamil Nadu, India
+  focus:
+    - Kubernetes platforms & GitOps
+    - AWS architecture & hybrid networking
+    - CI/CD automation with rollback strategies
+    - DevSecOps, IAM hardening & audit-ready controls
+    - Observability, alerting & cost optimisation
+  currently_exploring:
+    - Automated DevOps agents
+    - Platform engineering & internal developer tooling
+  open_to: [consulting, collaboration, mentorship, 1:1 sessions]
+```
 
-I'm **Alvin Irudaya Rajan**, **Cloud & DevOps Engineer** with strong expertise in building resilient, scalable, and secure infrastructure solutions across hybrid environments (AWS + On-Prem). My core passion lies in DevSecOps, infrastructure automation, observability, and securing mission-critical systems.
+<br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Education
-
-🎓 **B.E. – Computer Science & Engineering**  
-**M.A.M. School of Engineering**, Trichy, Tamil Nadu, India  
-Graduated: 2024
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Skills & Technologies
-
-<p align="center">
-  <!-- ☁️ Cloud Platforms & Services -->
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=flat&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-Cloud-0078D4?style=flat&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/GCP-Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenStack-Cloud-ED1944?style=flat&logo=openstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-CDN-F38020?style=flat&logo=cloudflare&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- ⚙️ DevOps & Automation -->
-  <img src="https://img.shields.io/badge/Docker-Container-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=flat&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-Automation-EE0000?style=flat&logo=ansible&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-IaC-623CE4?style=flat&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Helm-K8s%20Charts-0F1689?style=flat&logo=helm&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NGINX-Web%20Server-009639?style=flat&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-Server-D22128?style=flat&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jenkins-CICD-D24939?style=flat&logo=jenkins&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-Workflow-2088FF?style=flat&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/ArgoCD-CD-EF7B4D?style=flat&logo=argo&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 🔐 Security & DevSecOps -->
-  <img src="https://img.shields.io/badge/VPN/IAM-Security-000000?style=flat&logo=protonvpn&logoColor=white" />
-  <img src="https://img.shields.io/badge/WireGuard-VPN-88171A?style=flat&logo=wireguard&logoColor=white" />
-  <img src="https://img.shields.io/badge/WAF/CDN-Protection-5A5A5A?style=flat&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSL/TLS-Encrypted-0033A0?style=flat&logo=letsencrypt&logoColor=white" />
-  <img src="https://img.shields.io/badge/SonarQube-Scanner-4E9BCD?style=flat&logo=sonarqube&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 📈 Monitoring & Observability -->
-  <img src="https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=flat&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/ELK-Stack-005571?style=flat&logo=elastic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Datadog-Metrics-632CA6?style=flat&logo=datadog&logoColor=white" />
-  <img src="https://img.shields.io/badge/CloudWatch-Logs-FF4F8B?style=flat&logo=amazoncloudwatch&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 🛠️ Development & Scripting -->
-  <img src="https://img.shields.io/badge/Java-Backend-007396?style=flat&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-Scripting-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-Scripting-4EAA25?style=flat&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/.NET-Framework-512BD4?style=flat&logo=dotnet&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 🎨 Frontend & UI Frameworks -->
-  <img src="https://img.shields.io/badge/React-JS-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Angular-JS-DD0031?style=flat&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-Web-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat&logo=css3&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 🔄 CI/CD & Version Control -->
-  <img src="https://img.shields.io/badge/Git-Versioning-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab-Code-FC6D26?style=flat&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bitbucket-Code-0052CC?style=flat&logo=bitbucket&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure%20DevOps-CICD-0078D7?style=flat&logo=azuredevops&logoColor=white" />
-</p>
-
-<p align="center">
-  <!-- 🧰 Infrastructure & Platforms -->
-  <img src="https://img.shields.io/badge/Linux-OS-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-OS-E95420?style=flat&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/CentOS-OS-262577?style=flat&logo=centos&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-OS-A81D33?style=flat&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMware-Virtualization-607078?style=flat&logo=vmware&logoColor=white" />
-</p>
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Professional Experience
-
-**Agnoshin Technologies** — *Associate Software Engineer (Cloud & DevOps)*  
-*2025 – Present*
-
-- Designed and deployed complex multi-tier hybrid architecture using AWS and on-prem resources.
-- Integrated DevSecOps best practices including CICD, IAM hardening, and audit-ready controls.
-- Built end-to-end observability stack using Prometheus + Grafana.
-- Automated deployments with Github Actions across environments with rollback strategy.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Projects
-
-**Three-Tier Secure Application on AWS**  
-- VPC isolation, NAT, SG hardening, IAM policies  
-- CI/CD pipeline via Jenkins with GitHub integration  
-- Route53 DNS + SSL with ACM, WAF for threat protection  
-
-**Defense-Grade Monitoring Solution**  
-- Metrics from microservices sent to Prometheus  
-- Grafana dashboards for real-time visualization  
-- Logging handled by ELK and CloudWatch  
-
-**Automated Deployment using Jenkins + Ansible**  
-- NGINX with reverse proxy  
-- Ansible playbooks triggered via Jenkins  
-- Blue-green deployment with zero downtime  
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Achievements
-
-- Eliminated $314 in AWS cost leakages for client project  
-- Represented company at **SaaS Connect 2024 (Coimbatore)** — expanded network with SaaS security professionals  
-- Delivered 20+ secure microservices with integrated monitoring and automation
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Personal Projects
-
-- **Cloud Portfolio Hosting** - S3 + CloudFront, GitHub Actions  
-- **Hazardous Gas Detection** - LSTM-based alerts, Flask backend on Lambda  
-- **E-commerce Backend Microservices** - Spring Boot + Docker + Kubernetes with Jenkins pipelines  
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Let's Connect
-
-<a href="mailto:alvin.devopsengineer@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/alvinirudayarajan" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://www.youtube.com/@techwith_alvin" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=flat&logo=youtube&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/alvinrajan.in" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-Follow-blueviolet?style=flat&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://twitter.com/alvinrajann" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat&logo=twitter&logoColor=white" />
-</a>
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Quote
-
-> “Security is not a product, but a process.” — *Bruce Schneier* <br>
-> “Devops is Devilery a product to the customer in a better, cheaper, faster and secure way.” — *Alvin*
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-### Portfolio
-
-[![View my Website](https://img.shields.io/badge/View-Portfolio-blue?style=for-the-badge&logo=amazon-aws)](https://myportfolioforalvin.s3.ap-south-1.amazonaws.com/my_Portfolio/index.html)
-
-![Hosted on AWS S3](https://img.shields.io/badge/Hosted_on-AWS_S3-orange?style=flat-square&logo=amazon-aws&logoColor=white)
-
-
-### Portfolio 2.0
-
-[![🌐 View My Portfolio](https://img.shields.io/badge/View-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://alvinrajan.vercel.app)
-
-![Deployed on Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+<!-- ===================== IMPACT ===================== -->
+## 📊 Impact at a glance
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alvin-dennis/alvin-dennis/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alvin-dennis/alvin-dennis/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/alvin-dennis/alvin-dennis/output/github-contribution-grid-snake.svg">
-</picture>
+
+| 💸 **65%** | ⚡ **4 days** | 🚀 **0 downtime** | 📦 **5+** |
+|:---:|:---:|:---:|:---:|
+| cloud cost reduction | greenfield → production | releases across customer environments | production projects delivered |
+
 </div>
 
+<br/>
 
+<!-- ===================== TECH STACK ===================== -->
+## 🧰 Tech stack
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+**☁️ Cloud & Infrastructure**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,linux,ubuntu,nginx&theme=dark" />
+</p>
 
-### Final Note: Signature motto 
+**⚙️ Containers, IaC & GitOps**
 
-> “I’m not just building pipelines, I’m building the future of how DevOps delivers value to business.”
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,helm,argocd&theme=dark" />
+</p>
 
+**🔄 CI/CD & Version control**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,git,github,gitlab,bitbucket&theme=dark" />
+</p>
 
-I'm Alvin, the Architect of Infrastructure Evolution.
-And this is my era.
+**📈 Observability & Security**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,kibana&theme=dark" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" />
+  <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" />
+  <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
+</p>
+
+**💻 Development & Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,js,ts,java,nodejs,react,tailwind,postgres,mongodb,redis,mysql&theme=dark" />
+</p>
+
+<br/>
+
+<!-- ===================== ARCHITECTURE ===================== -->
+## 🏗️ How I ship
+
+A typical delivery flow I build and operate end to end:
+
+<div align="center">
+  <img src="pipeline.svg" width="100%" alt="CI/CD flow: push, build, scan, registry, ArgoCD, Kubernetes, monitoring with alerts and auto rollback" />
+</div>
+
+<br/>
+
+<!-- ===================== EXPERIENCE ===================== -->
+## 💼 Experience
+
+### AgnoShin Technologies — *DevOps & Cloud Engineer*
+`Jan 2025 – Present`
+
+- Architected and operated **highly available AWS + Kubernetes environments** for real-time and SaaS workloads, including hybrid AWS and on-prem topologies.
+- Built **CI/CD pipelines** with GitHub Actions and AWS CodePipeline, with environment promotion and rollback strategies.
+- Delivered **zero-downtime production deployments** across multiple customer environments.
+- Cut cloud infrastructure cost by **65%+** through right-sizing, reserved capacity and cluster consolidation.
+- Embedded **DevSecOps** practices: IAM hardening, image scanning, code-quality gates and audit-ready controls.
+- Built the **observability stack** with Prometheus, Grafana and alerting, and acted as end-to-end owner for cloud, networking, CI/CD and production reliability.
+
+<br/>
+
+<!-- ===================== PROJECTS ===================== -->
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud-Native SaaS Platform
+**AWS architecture, CI/CD & production ops**
+
+3-tier AWS design (frontend, API, database) with VPC isolation, IAM, SSL/DNS, event-driven workflows, site-to-site VPN and cost tuning.
+
+`AWS` `GitHub Actions` `CodePipeline` `VPC` `IAM`
+
+</td>
+<td width="50%" valign="top">
+
+### ☸️ Kubernetes Platform
+**Cluster admin, Helm & GitOps**
+
+HA cluster running real-time and API workloads, ArgoCD delivery, Helm charts for every service, NGINX Ingress with SSL, Redis and MongoDB in HA mode.
+
+`Kubernetes` `ArgoCD` `Helm` `NGINX` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚨 Kubernetes Alerting & Health-Check System
+**Warning → Down → Resolved lifecycle**
+
+Health checks for apps and core cluster services (nodes, API server, CoreDNS, ingress, databases) with Slack and Gmail alerts, severity routing, grouping and dedup to prevent alert fatigue.
+
+`Prometheus` `Alertmanager` `Slack` `Kubernetes`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔁 Enterprise CI/CD Framework
+**GitHub Actions, end to end**
+
+Reusable workflows with GHCR, SonarQube and Trivy gates, SSH deploy to EC2 and automated rollback.
+
+`GitHub Actions` `GHCR` `SonarQube` `Trivy` `EC2`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+- **Three-Tier Secure App on AWS**: VPC isolation, NAT, hardened security groups, Route53 + ACM SSL, WAF, Jenkins pipeline.
+- **Jenkins + Ansible Blue-Green Deployments**: NGINX reverse proxy, playbooks triggered from Jenkins, zero-downtime cutover.
+- **Defense-Grade Monitoring**: Prometheus metrics from microservices, Grafana dashboards, logs in ELK and CloudWatch.
+- **E-commerce Microservices**: Spring Boot + Docker + Kubernetes with Jenkins pipelines.
+- **Hazardous Gas Detection**: LSTM-based alerts with a Flask backend on AWS Lambda.
+
+</details>
+
+<br/>
+
+<!-- ===================== STATS ===================== -->
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=allwinrajan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=0ea5e9&icon_color=22d3ee" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allwinrajan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=0ea5e9&langs_count=8" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=allwinrajan&theme=tokyonight&hide_border=true&background=0f172a&ring=0ea5e9&fire=22d3ee&currStreakLabel=0ea5e9" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/allwinrajan/allwinrajan/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/allwinrajan/allwinrajan/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/allwinrajan/allwinrajan/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ===================== EDUCATION & CERTS ===================== -->
+## 🎓 Education & certifications
+
+**B.E. Computer Science & Engineering**, M.A.M. School of Engineering, Trichy (2020 – 2024)
+
+<p>
+  <img src="https://img.shields.io/badge/IBM-DevOps%20Essentials-0f62fe?style=flat-square&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM-Git%20%26%20GitHub-0f62fe?style=flat-square&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM-Intro%20to%20Cloud%20Computing-0f62fe?style=flat-square&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Technical%20Essentials-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Meta-Back--End%20Development-0866ff?style=flat-square&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/HarvardX-CS50%20SQL-A51C30?style=flat-square&logo=harvard&logoColor=white" />
+</p>
+
+<sub>13 verified certifications in total. Full list on my <a href="https://alvinrajan.vercel.app">portfolio</a>.</sub>
+
+<br/>
+
+<!-- ===================== CONTACT ===================== -->
+## 🤝 Let's work together
+
+I'm always up for interesting infrastructure problems: **EKS migrations, CI/CD overhauls, cost optimisation, observability, and platform builds.** Tell me what you're building and I'll come back with specifics, usually within a day.
+
+<div align="center">
+
+<a href="https://alvinrajan.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-0ea5e9?style=for-the-badge" /></a>
+<a href="mailto:alvin.devopsengineer@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-ea4335?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/alvinirudayarajan"><img src="https://img.shields.io/badge/💼_LinkedIn-0a66c2?style=for-the-badge" /></a>
+<a href="https://twitter.com/alvinrajann"><img src="https://img.shields.io/badge/🐦_Twitter-1da1f2?style=for-the-badge" /></a>
+<a href="https://www.instagram.com/alvinrajan.in"><img src="https://img.shields.io/badge/📸_Instagram-e4405f?style=for-the-badge" /></a>
+
+<br/><br/>
+
+> *"Security is not a product, but a process."* — Bruce Schneier
+>
+> *"DevOps is delivering value to the customer in a better, cheaper, faster and more secure way."* — Alvin
+
+<img width="100%" src="footer.svg" alt="footer" />
+
+</div>
